@@ -1,0 +1,4 @@
+If:
+  PathMatch: include/sokol_.*\.h
+Diagnostics:
+  Suppress: "*"

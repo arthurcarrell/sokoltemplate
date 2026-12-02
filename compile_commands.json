@@ -1,0 +1,42 @@
+[
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-O0",
+      "-Isrc",
+      "-Iinclude",
+      "-Ishaders",
+      "-fsanitize=address,undefined",
+      "-g",
+      "src/main.c",
+      "-o",
+      "obj/main.o"
+    ],
+    "directory": "/Users/arthurcarrell/Projects/gpusand",
+    "output": "obj/main.o"
+  },
+  {
+    "file": "src/sokol.impl.m",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-O0",
+      "-Isrc",
+      "-Iinclude",
+      "-Ishaders",
+      "-fsanitize=address,undefined",
+      "-g",
+      "src/sokol.impl.m",
+      "-o",
+      "obj/sokol.impl.o"
+    ],
+    "directory": "/Users/arthurcarrell/Projects/gpusand",
+    "output": "obj/sokol.impl.o"
+  }
+]
