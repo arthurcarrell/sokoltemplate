@@ -40,7 +40,7 @@ void init() {
         .layout = {
             .attrs = {
                 [0] = { .format=SG_VERTEXFORMAT_FLOAT3 }, // x, y, z
-                [1] = { .format=SG_VERTEXFORMAT_FLOAT4 }
+                [1] = { .format=SG_VERTEXFORMAT_FLOAT4 } // r, g, b, a
             }
         },
         .shader = shader
